@@ -33,11 +33,11 @@ function AdminCustomers() {
         try {
             const [enquiryResponse, quoteResponse] = await Promise.all([
                 axios.get(
-                    "http://localhost:5000/api/enquiry/all",
+                    "http://https://le-casa-deuce-backend-new.onrender.com/api/enquiry/all",
                     getAuthConfig()
                 ),
                 axios.get(
-                    "http://localhost:5000/api/quote/all",
+                    "http://https://le-casa-deuce-backend-new.onrender.com/api/quote/all",
                     getAuthConfig()
                 )
             ]);

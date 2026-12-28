@@ -137,7 +137,7 @@ function Footer() {
                     <p className="text-gray-500 text-sm text-center">
                         Designed & Developed by{" "}
                         <span className="text-green-500 font-medium">
-                            Basim Yasin Shah
+                            Basim Yasin
                         </span>
                     </p>
 

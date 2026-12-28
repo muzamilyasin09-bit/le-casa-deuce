@@ -41,7 +41,7 @@ function Contact() {
 
         try {
             const { data } = await axios.post(
-                "http://localhost:5000/api/enquiry/create",
+                "http://https://le-casa-deuce-backend-new.onrender.com/api/enquiry/create",
                 formData
             );
 

@@ -41,7 +41,7 @@ function Quote() {
 
         try {
             const { data } = await axios.post(
-                "http://localhost:5000/api/quote/create",
+                "http://https://le-casa-deuce-backend-new.onrender.com/api/quote/create",
                 formData
             );
 
@@ -371,3 +371,4 @@ function Quote() {
 }
 
 export default Quote;
+    

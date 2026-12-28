@@ -30,7 +30,7 @@ function AdminQuotes() {
     const fetchQuotes = async () => {
         try {
             const response = await axios.get(
-                "http://localhost:5000/api/quote/all",
+                "http://https://le-casa-deuce-backend-new.onrender.com/api/quote/all",
                 getAuthConfig()
             );
 
@@ -52,7 +52,7 @@ function AdminQuotes() {
     const updateStatus = async (id, status) => {
         try {
             const response = await axios.put(
-                `http://localhost:5000/api/quote/update/${id}`,
+                `http://https://le-casa-deuce-backend-new.onrender.com/api/quote/update/${id}`,
                 { status },
                 getAuthConfig()
             );
@@ -82,7 +82,7 @@ function AdminQuotes() {
 
         try {
             const response = await axios.delete(
-                `http://localhost:5000/api/quote/delete/${id}`,
+                `http://https://le-casa-deuce-backend-new.onrender.com/api/quote/delete/${id}`,
                 getAuthConfig()
             );
 

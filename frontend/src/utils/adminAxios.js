@@ -1,8 +1,8 @@
+
 import axios from "axios";
-import { useNavigate } from "react-router-dom";
 
 const adminAxios = axios.create({
-    baseURL: "http://localhost:5000/api"
+    baseURL: "https://le-casa-deuce-backend-new.onrender.com/api"
 });
 
 // Attach admin token to every request
@@ -27,8 +27,10 @@ adminAxios.interceptors.response.use(
             localStorage.removeItem("adminToken");
             localStorage.removeItem("admin");
 
-            if (window.location.pathname.startsWith("/admin") &&
-                window.location.pathname !== "/admin/login") {
+            if (
+                window.location.pathname.startsWith("/admin") &&
+                window.location.pathname !== "/admin/login"
+            ) {
                 window.location.href = "/admin/login";
             }
         }
