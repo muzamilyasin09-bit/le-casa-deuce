@@ -118,7 +118,7 @@ function Footer() {
 
                             <div className="flex items-start gap-3">
                                 <Mail size={19} className="text-green-500 shrink-0" />
-                                <p>lecasadeuce@hotmail.com</p>
+                                <p>lecasaeuce@hotmail.com</p>
                             </div>
 
                         </div>
