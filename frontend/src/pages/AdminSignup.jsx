@@ -49,7 +49,7 @@ function AdminSignup() {
             setLoading(true);
 
             const response = await axios.post(
-                "http://https://le-casa-deuce-backend-new.onrender.com/api/admin/signup",
+                "https://://le-casa-deuce-backend-new.onrender.com/api/admin/signup",
                 {
                     name: formData.name,
                     email: formData.email,

@@ -59,7 +59,7 @@ function AdminSettings() {
         const fetchSettings = async () => {
             try {
                 const response = await axios.get(
-                    "http://https://le-casa-deuce-backend-new.onrender.com/api/settings"
+                    "https://://le-casa-deuce-backend-new.onrender.com/api/settings"
                 );
 
                 if (response.data.success) {
@@ -102,7 +102,7 @@ function AdminSettings() {
 
         try {
             const response = await axios.put(
-                "http://https://le-casa-deuce-backend-new.onrender.com/api/settings/update",
+                "https://://le-casa-deuce-backend-new.onrender.com/api/settings/update",
                 {
                     companyName: company.companyName,
                     email: company.email,

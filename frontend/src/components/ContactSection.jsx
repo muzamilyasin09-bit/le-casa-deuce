@@ -33,7 +33,7 @@ function ContactSection() {
 
         try {
             const { data } = await axios.post(
-                "http://https://le-casa-deuce-backend-new.onrender.com/api/enquiry/create",
+                "https://://le-casa-deuce-backend-new.onrender.com/api/enquiry/create",
                 formData
             );
 

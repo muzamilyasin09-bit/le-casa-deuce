@@ -77,7 +77,7 @@ function Admin() {
         const fetchCompanySettings = async () => {
             try {
                 const response = await axios.get(
-                    "http://https://le-casa-deuce-backend-new.onrender.com/api/settings"
+                    "https://://le-casa-deuce-backend-new.onrender.com/api/settings"
                 );
 
                 if (response.data.success) {

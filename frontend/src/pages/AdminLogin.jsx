@@ -21,7 +21,7 @@ function AdminLogin() {
             setError("");
 
             const response = await axios.post(
-                "http://https://le-casa-deuce-backend-new.onrender.com/api/admin/login",
+                "https://://le-casa-deuce-backend-new.onrender.com/api/admin/login",
                 {
                     email,
                     password

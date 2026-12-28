@@ -32,7 +32,7 @@ function AdminEnquiries() {
     const fetchEnquiries = async () => {
         try {
             const response = await axios.get(
-                "http://https://le-casa-deuce-backend-new.onrender.com/api/enquiry/all",
+                "https://://le-casa-deuce-backend-new.onrender.com/api/enquiry/all",
                 getAuthConfig()
             );
 
@@ -55,7 +55,7 @@ function AdminEnquiries() {
     const updateStatus = async (id, status) => {
         try {
             const response = await axios.put(
-                `http://https://le-casa-deuce-backend-new.onrender.com/api/enquiry/update/${id}`,
+                `https://://le-casa-deuce-backend-new.onrender.com/api/enquiry/update/${id}`,
                 { status },
                 getAuthConfig()
             );
@@ -87,7 +87,7 @@ function AdminEnquiries() {
 
         try {
             const response = await axios.delete(
-                `http://https://le-casa-deuce-backend-new.onrender.com/api/enquiry/delete/${id}`,
+                `https://://le-casa-deuce-backend-new.onrender.com/api/enquiry/delete/${id}`,
                 getAuthConfig()
             );
 

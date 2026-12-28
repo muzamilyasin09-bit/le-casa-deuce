@@ -41,7 +41,7 @@ function Quote() {
 
         try {
             const { data } = await axios.post(
-                "http://https://le-casa-deuce-backend-new.onrender.com/api/quote/create",
+                "https://://le-casa-deuce-backend-new.onrender.com/api/quote/create",
                 formData
             );
 
